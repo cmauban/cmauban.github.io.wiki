@@ -1,7 +1,28 @@
-**How do I make API requests?**
-- What is the base URL for all requests?
-- Are there any headers or query parameters required?
+**How do I make API requests?**  
+GET - reads a resource. returns HTTP 200 on success. 400 on failure.
+
+- What is the base URL for all requests?  
+`https://openapi.etsy.com/v2/listings/:listing_id`
+
+`:listing_id` is the unique id of resources and we have to change it for the correct placeholder before making a call  
+
+- Are there any headers or query parameters required?  
+Yes. we need query params of the URL or as POST params. The params are `string, int, epoch, float, boolean, user_id_or_name, shop_id_or_name, team_id_or_name`  
+
 - What kind of response should I expect?
+the response format's standard structure:
+```
+{
+     "count":integer,
+     "results": [
+         { result object }
+     ],
+     "params": { parameters },
+     "type":result type
+}
+
+```
+Where `count` specified the total number of results available for this call. `results` will be and array for results. `params` will be the parameters that were passed in the request. type specified the type of objects in the results array.  
 
 **How does the API handle authentication?**    
 Etsy API requires an application key that is provided during app registration. This key identifies your application to the Etsy web service and used to track overall call usage. You need this application key to start the OAuth authentication process.
