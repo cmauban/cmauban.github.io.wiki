@@ -2,6 +2,10 @@
 
 #### Firebase REST
 
+- an empty api so you can create any api you want.
+- its like creating .json file with stuff that you want.
+- replaces the backend.
+
 We'll need somewhere to save our data for this week's application, and we don't have a ready API that can provide the data for us. Looks like we'll have to make our own with Firebase! Start with [the Firebase REST API docs](https://www.firebase.com/docs/rest/) and delve into the supporting documentation as necessary.
 
  * What **operations** does the Firebase REST API support? -`PUT`
@@ -10,6 +14,8 @@ We'll need somewhere to save our data for this week's application, and we don't 
  * What **format** does Firebase expect data to be in? -we can use any firebase data URL as a REST endpoint by appening `.json` to the end of the URL and sending standard HTTPS requests.
 
 #### Restangular
+
+- better than $http
 
 While we could totally use `$http` to interact with our Firebase apps, [the Restangular library](https://github.com/mgonto/restangular) makes interacting with [REST-ful APIs](https://en.wikipedia.org/wiki/Representational_state_transfer) _much_ easier. The whole API for Restangular fits in a single `README`, so start looking over that.
 
